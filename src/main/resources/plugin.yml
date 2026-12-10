@@ -8,3 +8,13 @@ api-version: '26.2'
 load: STARTUP
 
 authors: [ Ni3Cz3k4j ]
+
+commands:
+  neos:
+    description: Main NEOS command for managing.
+    permission: neos.owner
+
+permissions:
+  neos.owner:
+    description: Allows acces to the main /neos command.
+    default: op
