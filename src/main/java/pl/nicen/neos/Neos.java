@@ -1,4 +1,4 @@
-package me.ni3cz3k4j.neos;
+package pl.nicen.neos;
 
 import org.bukkit.plugin.java.JavaPlugin;
 

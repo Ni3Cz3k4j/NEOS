@@ -1,9 +1,9 @@
 name: Neos
-description: $description
-prefix: NEOS ^^
+description: '{$description}'
+prefix: 'NEOS ^^'
 version: '${version}'
 
-main: me.ni3cz3k4j.neos.Neos
+main: pl.nicen.neos.Neos
 api-version: '26.2'
 load: STARTUP
 
@@ -16,5 +16,5 @@ commands:
 
 permissions:
   neos.owner:
-    description: Allows acces to the main /neos command.
+    description: Allows access to the main /neos command.
     default: op
