@@ -1,0 +1,10 @@
+name: Neos
+description: $description
+prefix: NEOS ^^
+version: '${version}'
+
+main: me.ni3cz3k4j.neos.Neos
+api-version: '26.2'
+load: STARTUP
+
+authors: [ Ni3Cz3k4j ]
