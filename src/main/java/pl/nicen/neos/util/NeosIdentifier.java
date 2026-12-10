@@ -87,4 +87,35 @@ public final class NeosIdentifier {
         return character == '/' //the only differnce between path characters and namespace chars is the slash - '/'
                 || isNamespaceCharacterValid(character);
     }
+
+    public String getNamespace() {
+        return namespace;
+    }
+
+    public String getPath() {
+        return path;
+    }
+
+    @Override
+    public String toString() {
+        return namespace + NAMESPACE_SEPARATOR + path;
+    }
+
+    @Override
+    public boolean equals(Object object) {
+        if (this == object) {
+            return true;
+        }
+
+        if (!(object instanceof NeosIdentifier other)) {
+            return false;
+        }
+
+        return namespace.equals(other.namespace) && path.equals(other.path);
+    }
+
+    @Override
+    public int hashCode() {
+        return 31 * namespace.hashCode() + path.hashCode();
+    }
 }
